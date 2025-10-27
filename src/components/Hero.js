@@ -1,10 +1,9 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import './Hero.css';
 
 const Hero = () => {
-  const [imageLoaded, setImageLoaded] = useState(false);
   const [imageError, setImageError] = useState(false);
 
   const containerVariants = {
@@ -87,7 +86,6 @@ const Hero = () => {
                 className="profile-image"
                 onLoad={() => {
                   console.log('Profile image loaded successfully');
-                  setImageLoaded(true);
                 }}
                 onError={(e) => {
                   console.log('Profile image failed to load, showing fallback');
